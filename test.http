@@ -1,0 +1,35 @@
+###
+#
+#browse Movies
+#
+GET http://localhost:4004/odata/v4/catalog/Movies
+#
+###browse Movies by ID
+GET http://localhost:38395/odata/v4/catalog/Movies
+
+###Insert a new Movie
+POST http://localhost:4004/odata/v4/catalog/Movies
+Content-Type: application/json
+
+{
+    "ID": "10",
+      "title": "Pushpa 2",
+      "director": "Sukumar",
+      "leadactor": "Allu Arjun",
+      "language": "Telugu",
+      "genre": "Drama, Action",
+      "year": 2024
+}
+###Update a Movie
+PATCH  http://localhost:44833/odata/v4/catalog/Movies
+Content-Type: application/json
+
+{
+    "ID": "05",
+      "title": "RRR",
+      "director": "SS.Rajamoli",
+      "leadactor": "Jr.NTR and Ram Charan",
+      "language": "Telugu",
+      "genre": "Drama, Action",
+      "Year": 2022
+}
